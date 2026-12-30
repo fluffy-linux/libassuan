@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 if test -e a.sock; then
     rm -f a.sock
